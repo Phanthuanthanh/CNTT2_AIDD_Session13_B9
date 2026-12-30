@@ -1,0 +1,58 @@
+commit 662df9a6dc59667234407427b0b23f3f15b3fe59 (HEAD -> master)
+Author: phthuanthanh <phanthuanthanh270606@gmail.com>
+Date:   Wed Dec 30 09:05:47 2026 +0700
+
+    refactor: extract booking API routes into server/bookings.js
+
+ server/bookings.js | 231 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ server/index.js    | 205 +----------------------------------------------
+ 2 files changed, 234 insertions(+), 202 deletions(-)
+
+commit 047b91a88c267072e706f1875987460d37ed1091
+Author: phthuanthanh <phanthuanthanh270606@gmail.com>
+Date:   Wed Dec 30 09:05:09 2026 +0700
+
+    test: add characterization tests for booking API routes
+
+ tests/bookings.characterization.test.js | 274 ++++++++++++++++++++++++++++++++
+ 1 file changed, 274 insertions(+)
+
+commit 5df4933397318fd9c2ce2f66be79f74164cf71f1
+Author: phthuanthanh <phanthuanthanh270606@gmail.com>
+Date:   Wed Dec 30 09:04:00 2026 +0700
+
+    chore: starting point
+
+ .gitignore                |    3 +
+ AGENTS.md                 |   14 +
+ index.html                |   12 +
+ package-lock.json         | 1792 +++++++++++++++++++++++++++++++++++++++++++++
+ package.json              |   23 +
+ server/db.js              |   31 +
+ server/index.js           |  301 ++++++++
+ src/App.jsx               |   51 ++
+ src/BookingForm.jsx       |  243 ++++++
+ src/DateField.jsx         |   31 +
+ src/MyBookingsView.jsx    |  160 ++++
+ src/RoomsView.jsx         |   88 +++
+ src/date.js               |   50 ++
+ src/main.jsx              |    5 +
+ src/styles.css            |  428 +++++++++++
+ tests/booking.api.test.js |  625 ++++++++++++++++
+ tests/date.test.js        |   60 ++
+ tests/safety.api.test.js  |   59 ++
+ tests/server-helper.js    |   56 ++
+ vite.config.js            |    4 +
+ 20 files changed, 4036 insertions(+)
+
+=== git diff --name-status 5df4933..047b91a (characterization tests commit) ===
+A	tests/bookings.characterization.test.js
+
+=== git diff --name-status 047b91a..662df9a (refactor commit) ===
+A	server/bookings.js
+M	server/index.js
+
+=== git diff --stat 047b91a..662df9a ===
+ server/bookings.js | 231 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ server/index.js    | 205 +----------------------------------------------
+ 2 files changed, 234 insertions(+), 202 deletions(-)

@@ -1,0 +1,16 @@
+# Kết quả chạy `npm test` tại commit gốc (5df4933 - chore: starting point)
+
+Lệnh: `npm test` (`node --test`)
+Kết quả tóm tắt:
+- Suites: 3 (`Booking API`, `date helpers`, `Booking API safety`)
+- Tests: 27
+- Pass: 27
+- Fail: 0
+- Duration: ~2215 ms
+
+Chi tiết từng suite:
+1. `tests/booking.api.test.js` (Booking API): 14/14 pass
+2. `tests/date.test.js` (date helpers): 7/7 pass
+3. `tests/safety.api.test.js` (Booking API safety): 6/6 pass
+
+Tổng cộng trước khi bổ sung characterization test: 27/27 pass.

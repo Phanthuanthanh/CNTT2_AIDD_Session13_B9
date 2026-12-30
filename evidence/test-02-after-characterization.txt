@@ -1,0 +1,22 @@
+# Kết quả chạy `npm test` sau khi thêm characterization tests (047b91a)
+
+Lệnh: `npm test` (`node --test`)
+Commit: `047b91a` - `test: add characterization tests for booking API routes`
+File thêm mới: `tests/bookings.characterization.test.js` (+6 tests)
+
+Kết quả tóm tắt:
+- Suites: 4 (`Booking API`, `Booking API characterization tests`, `date helpers`, `Booking API safety`)
+- Tests: 33
+- Pass: 33
+- Fail: 0
+- Duration: ~1897 ms
+
+Chi tiết 6 test mới trong `tests/bookings.characterization.test.js`:
+1. ok 1 - lists all bookings sorted across owners and returns empty list for unknown owner
+2. ok 2 - validates weekly repeat bounds and rejects when all weekly slots conflict
+3. ok 3 - supports POST cancel with empty body and keeps repeat cancel idempotent
+4. ok 4 - handles scope following on all-past series with 409 and on non-series booking as single cancel
+5. ok 5 - validates reschedule broken/empty JSON and returns persisted updated slot
+6. ok 6 - returns 404 for unknown booking routes and omits bookedSlots on rooms without date
+
+Tổng cộng trước khi refactor: 33/33 pass.
